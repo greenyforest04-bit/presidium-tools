@@ -3,8 +3,8 @@ package checker_test
 import (
 	"testing"
 
-	"github.com/openimsdk/tools/checker"
-	"github.com/openimsdk/tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/checker"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
 	"github.com/stretchr/testify/assert"
 )
 

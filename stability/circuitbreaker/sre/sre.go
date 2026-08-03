@@ -7,8 +7,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/openimsdk/tools/stability/circuitbreaker"
-	"github.com/openimsdk/tools/stability/internal/window"
+	"github.com/presidiummessengersdk/presidium-tools/stability/circuitbreaker"
+	"github.com/presidiummessengersdk/presidium-tools/stability/internal/window"
 )
 
 // Option is sre breaker option function.

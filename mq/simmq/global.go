@@ -3,7 +3,7 @@ package simmq
 import (
 	"sync"
 
-	"github.com/openimsdk/tools/mq"
+	"github.com/presidiummessengersdk/presidium-tools/mq"
 )
 
 const defaultMqSize = 1024 * 16

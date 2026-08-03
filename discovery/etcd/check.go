@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/openimsdk/tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
 	clientv3 "go.etcd.io/etcd/client/v3"
 )
 

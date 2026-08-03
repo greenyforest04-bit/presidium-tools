@@ -16,9 +16,9 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	"github.com/openimsdk/protocol/constant"
-	"github.com/openimsdk/tools/errs"
-	"github.com/openimsdk/tools/mcontext"
+	"github.com/presidiummessengersdk/presidium-protocol/constant"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/mcontext"
 )
 
 const BroadcastPath = "/internal/api_invoke_rpc"

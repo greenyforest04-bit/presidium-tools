@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/openimsdk/tools/discovery"
+	"github.com/presidiummessengersdk/presidium-tools/discovery"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 )

@@ -9,8 +9,8 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/openimsdk/tools/mcontext"
-	"github.com/openimsdk/tools/mq"
+	"github.com/presidiummessengersdk/presidium-tools/mcontext"
+	"github.com/presidiummessengersdk/presidium-tools/mq"
 	"github.com/redis/go-redis/v9"
 )
 

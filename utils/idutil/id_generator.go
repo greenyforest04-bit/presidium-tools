@@ -15,9 +15,9 @@
 package idutil
 
 import (
-	"github.com/openimsdk/tools/utils/encrypt"
-	"github.com/openimsdk/tools/utils/stringutil"
-	"github.com/openimsdk/tools/utils/timeutil"
+	"github.com/presidiummessengersdk/presidium-tools/utils/encrypt"
+	"github.com/presidiummessengersdk/presidium-tools/utils/stringutil"
+	"github.com/presidiummessengersdk/presidium-tools/utils/timeutil"
 	"math/rand"
 	"strconv"
 	"time"

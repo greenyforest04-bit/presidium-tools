@@ -17,7 +17,7 @@ package zookeeper
 import (
 	"context"
 
-	"github.com/openimsdk/tools/log"
+	"github.com/presidiummessengersdk/presidium-tools/log"
 )
 
 type nilLog struct{}

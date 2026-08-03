@@ -11,8 +11,8 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/openimsdk/tools/log"
-	"github.com/openimsdk/tools/mq"
+	"github.com/presidiummessengersdk/presidium-tools/log"
+	"github.com/presidiummessengersdk/presidium-tools/mq"
 	"github.com/redis/go-redis/v9"
 )
 

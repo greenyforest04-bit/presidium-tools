@@ -5,9 +5,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/openimsdk/tools/stability/internal/cpu"
-	"github.com/openimsdk/tools/stability/internal/window"
-	"github.com/openimsdk/tools/stability/ratelimit"
+	"github.com/presidiummessengersdk/presidium-tools/stability/internal/cpu"
+	"github.com/presidiummessengersdk/presidium-tools/stability/internal/window"
+	"github.com/presidiummessengersdk/presidium-tools/stability/ratelimit"
 )
 
 var (

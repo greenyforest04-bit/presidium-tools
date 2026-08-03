@@ -9,7 +9,7 @@ import (
 
 	"google.golang.org/grpc"
 
-	"github.com/openimsdk/tools/discovery"
+	"github.com/presidiummessengersdk/presidium-tools/discovery"
 )
 
 var (

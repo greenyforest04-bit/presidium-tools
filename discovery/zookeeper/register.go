@@ -5,7 +5,7 @@ import (
 	"time"
 
 	"github.com/go-zookeeper/zk"
-	"github.com/openimsdk/tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
 	"google.golang.org/grpc"
 )
 

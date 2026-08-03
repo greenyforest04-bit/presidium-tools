@@ -9,16 +9,16 @@ import (
 	"sync"
 	"time"
 
-	"github.com/openimsdk/tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
 
-	rotatelogs "github.com/openimsdk/tools/log/file-rotatelogs"
-	"github.com/openimsdk/tools/utils/stringutil"
+	rotatelogs "github.com/presidiummessengersdk/presidium-tools/log/file-rotatelogs"
+	"github.com/presidiummessengersdk/presidium-tools/utils/stringutil"
 
 	"go.uber.org/zap"
 	"go.uber.org/zap/zapcore"
 
-	"github.com/openimsdk/protocol/constant"
-	"github.com/openimsdk/tools/mcontext"
+	"github.com/presidiummessengersdk/presidium-protocol/constant"
+	"github.com/presidiummessengersdk/presidium-tools/mcontext"
 )
 
 var (

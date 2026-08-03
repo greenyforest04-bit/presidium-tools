@@ -3,8 +3,8 @@ package client
 import (
 	"context"
 
-	"github.com/openimsdk/protocol/constant"
-	"github.com/openimsdk/tools/errs"
+	"github.com/presidiummessengersdk/presidium-protocol/constant"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/metadata"
 )

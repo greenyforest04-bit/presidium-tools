@@ -7,10 +7,10 @@ import (
 	"sync"
 	"time"
 
-	"github.com/openimsdk/tools/db/redisutil"
-	"github.com/openimsdk/tools/errs"
-	"github.com/openimsdk/tools/log"
-	"github.com/openimsdk/tools/timer"
+	"github.com/presidiummessengersdk/presidium-tools/db/redisutil"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/log"
+	"github.com/presidiummessengersdk/presidium-tools/timer"
 	"github.com/redis/go-redis/v9"
 )
 

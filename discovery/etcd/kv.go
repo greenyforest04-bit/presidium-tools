@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/openimsdk/tools/errs"
-	"github.com/openimsdk/tools/log"
-	"github.com/openimsdk/tools/utils/datautil"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/log"
+	"github.com/presidiummessengersdk/presidium-tools/utils/datautil"
 	"go.etcd.io/etcd/api/v3/mvccpb"
 	clientv3 "go.etcd.io/etcd/client/v3"
 	"go.uber.org/zap"

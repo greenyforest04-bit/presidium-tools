@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/openimsdk/tools/discovery"
+	"github.com/presidiummessengersdk/presidium-tools/discovery"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/grpc"
 	"google.golang.org/protobuf/types/known/wrapperspb"

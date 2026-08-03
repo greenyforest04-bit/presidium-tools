@@ -3,9 +3,9 @@ package apiresp
 import (
 	"testing"
 
-	"github.com/openimsdk/protocol/relation"
-	"github.com/openimsdk/protocol/wrapperspb"
-	"github.com/openimsdk/tools/utils/jsonutil"
+	"github.com/presidiummessengersdk/presidium-protocol/relation"
+	"github.com/presidiummessengersdk/presidium-protocol/wrapperspb"
+	"github.com/presidiummessengersdk/presidium-tools/utils/jsonutil"
 )
 
 func TestName(t *testing.T) {

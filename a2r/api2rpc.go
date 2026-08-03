@@ -5,13 +5,13 @@ import (
 	"io"
 	"net/http"
 
-	"github.com/openimsdk/tools/checker"
+	"github.com/presidiummessengersdk/presidium-tools/checker"
 
 	"github.com/gin-gonic/gin"
 	"github.com/gin-gonic/gin/binding"
-	"github.com/openimsdk/tools/apiresp"
-	"github.com/openimsdk/tools/errs"
-	"github.com/openimsdk/tools/utils/jsonutil"
+	"github.com/presidiummessengersdk/presidium-tools/apiresp"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/utils/jsonutil"
 	"google.golang.org/grpc"
 )
 

@@ -19,7 +19,7 @@ import (
 	"encoding/json"
 	"fmt"
 
-	"github.com/openimsdk/tools/queue/task"
+	"github.com/presidiummessengersdk/presidium-tools/queue/task"
 	"github.com/redis/go-redis/v9"
 )
 

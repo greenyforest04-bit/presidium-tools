@@ -7,9 +7,9 @@ import (
 	"net/http/httptest"
 	"testing"
 
-	"github.com/openimsdk/protocol/constant"
-	"github.com/openimsdk/tools/errs"
-	"github.com/openimsdk/tools/mcontext"
+	"github.com/presidiummessengersdk/presidium-protocol/constant"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/mcontext"
 	"github.com/stretchr/testify/require"
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/wrapperspb"

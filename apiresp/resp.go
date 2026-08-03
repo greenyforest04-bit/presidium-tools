@@ -5,8 +5,8 @@ import (
 	"errors"
 	"reflect"
 
-	"github.com/openimsdk/tools/errs"
-	"github.com/openimsdk/tools/utils/jsonutil"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/utils/jsonutil"
 )
 
 type ApiResponse struct {

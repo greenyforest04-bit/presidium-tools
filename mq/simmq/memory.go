@@ -6,7 +6,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/openimsdk/tools/mq"
+	"github.com/presidiummessengersdk/presidium-tools/mq"
 )
 
 var (

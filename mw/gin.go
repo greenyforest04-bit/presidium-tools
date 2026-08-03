@@ -5,13 +5,13 @@ import (
 	"strings"
 
 	"github.com/golang-jwt/jwt/v4"
-	"github.com/openimsdk/tools/log"
-	"github.com/openimsdk/tools/tokenverify"
+	"github.com/presidiummessengersdk/presidium-tools/log"
+	"github.com/presidiummessengersdk/presidium-tools/tokenverify"
 
 	"github.com/gin-gonic/gin"
-	"github.com/openimsdk/protocol/constant"
-	"github.com/openimsdk/tools/apiresp"
-	"github.com/openimsdk/tools/errs"
+	"github.com/presidiummessengersdk/presidium-protocol/constant"
+	"github.com/presidiummessengersdk/presidium-tools/apiresp"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
 )
 
 // CorsHandler gin cross-domain configuration.

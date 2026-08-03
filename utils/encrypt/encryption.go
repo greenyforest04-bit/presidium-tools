@@ -7,7 +7,7 @@ import (
 	"crypto/md5"
 	"encoding/hex"
 
-	"github.com/openimsdk/tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
 )
 
 // Md5 returns the md5 hash of the input string.

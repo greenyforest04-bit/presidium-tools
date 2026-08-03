@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/openimsdk/tools/errs"
-	"github.com/openimsdk/tools/log"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/log"
 	"github.com/redis/go-redis/v9"
 )
 

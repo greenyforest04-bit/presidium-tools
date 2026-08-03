@@ -8,9 +8,9 @@ import (
 	"time"
 
 	"github.com/go-zookeeper/zk"
-	"github.com/openimsdk/tools/discovery"
-	"github.com/openimsdk/tools/errs"
-	"github.com/openimsdk/tools/log"
+	"github.com/presidiummessengersdk/presidium-tools/discovery"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/log"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/resolver"
 )

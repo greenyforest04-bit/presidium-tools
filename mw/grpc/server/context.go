@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/openimsdk/protocol/constant"
+	"github.com/presidiummessengersdk/presidium-protocol/constant"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/metadata"

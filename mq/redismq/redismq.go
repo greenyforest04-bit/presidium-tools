@@ -1,4 +1,4 @@
-// Package redismq implements the message-queue contract (github.com/openimsdk/tools/mq)
+// Package redismq implements the message-queue contract (github.com/presidiummessengersdk/presidium-tools/mq)
 // on top of Redis Streams. It is the multi-instance alternative to the in-process
 // simmq (memory) implementation: simmq can only run inside a single process, while
 // this package lets several instances share one queue through a Redis Stream
@@ -63,7 +63,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/openimsdk/tools/mq"
+	"github.com/presidiummessengersdk/presidium-tools/mq"
 	"github.com/redis/go-redis/v9"
 )
 

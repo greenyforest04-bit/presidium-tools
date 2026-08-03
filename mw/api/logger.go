@@ -2,16 +2,16 @@ package api
 
 import (
 	"bytes"
-	"github.com/openimsdk/tools/utils/datautil"
+	"github.com/presidiummessengersdk/presidium-tools/utils/datautil"
 	"io"
 	"time"
 
 	"github.com/gin-gonic/gin"
 	"github.com/google/uuid"
-	"github.com/openimsdk/protocol/constant"
-	"github.com/openimsdk/tools/apiresp"
-	"github.com/openimsdk/tools/errs"
-	"github.com/openimsdk/tools/log"
+	"github.com/presidiummessengersdk/presidium-protocol/constant"
+	"github.com/presidiummessengersdk/presidium-tools/apiresp"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/log"
 )
 
 func GinLogger(skipPath ...string) gin.HandlerFunc {

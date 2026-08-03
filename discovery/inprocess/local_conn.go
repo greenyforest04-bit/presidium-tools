@@ -8,7 +8,7 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	"github.com/openimsdk/tools/log"
+	"github.com/presidiummessengersdk/presidium-tools/log"
 )
 
 func newLocalConn(target func() string) *localConn {

@@ -3,7 +3,7 @@ package specialerror
 import (
 	"errors"
 
-	"github.com/openimsdk/tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
 )
 
 func AddErrHandler(h func(err error) errs.CodeError) (err error) {

@@ -4,9 +4,9 @@ import (
 	"context"
 	"crypto/tls"
 
-	"github.com/openimsdk/tools/errs"
-	"github.com/openimsdk/tools/mw/specialerror"
-	"github.com/openimsdk/tools/xtls"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/mw/specialerror"
+	"github.com/presidiummessengersdk/presidium-tools/xtls"
 	"github.com/redis/go-redis/v9"
 )
 

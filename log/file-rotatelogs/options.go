@@ -1,7 +1,7 @@
 package rotatelogs
 
 import (
-	"github.com/openimsdk/tools/log/file-rotatelogs/internal/option"
+	"github.com/presidiummessengersdk/presidium-tools/log/file-rotatelogs/internal/option"
 	"time"
 )
 

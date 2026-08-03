@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/openimsdk/tools/stability/internal/window"
+	"github.com/presidiummessengersdk/presidium-tools/stability/internal/window"
 	"github.com/stretchr/testify/assert"
 )
 

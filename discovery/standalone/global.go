@@ -3,7 +3,7 @@ package standalone
 import (
 	"context"
 
-	"github.com/openimsdk/tools/discovery"
+	"github.com/presidiummessengersdk/presidium-tools/discovery"
 	"google.golang.org/grpc"
 )
 

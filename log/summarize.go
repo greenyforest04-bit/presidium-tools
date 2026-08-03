@@ -3,7 +3,7 @@ package log
 import (
 	"reflect"
 
-	"github.com/openimsdk/tools/utils/datautil"
+	"github.com/presidiummessengersdk/presidium-tools/utils/datautil"
 )
 
 const summarizeLen = 30

@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/openimsdk/tools/discovery"
-	"github.com/openimsdk/tools/log"
+	"github.com/presidiummessengersdk/presidium-tools/discovery"
+	"github.com/presidiummessengersdk/presidium-tools/log"
 	"go.etcd.io/etcd/api/v3/mvccpb"
 	clientv3 "go.etcd.io/etcd/client/v3"
 	"go.uber.org/zap"

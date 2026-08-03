@@ -17,12 +17,12 @@ import (
 	"unsafe"
 
 	"github.com/minio/minio-go/v7"
-	"github.com/openimsdk/tools/s3"
+	"github.com/presidiummessengersdk/presidium-tools/s3"
 
 	"github.com/minio/minio-go/v7/pkg/credentials"
 	"github.com/minio/minio-go/v7/pkg/signer"
-	"github.com/openimsdk/tools/errs"
-	"github.com/openimsdk/tools/log"
+	"github.com/presidiummessengersdk/presidium-tools/errs"
+	"github.com/presidiummessengersdk/presidium-tools/log"
 )
 
 const (

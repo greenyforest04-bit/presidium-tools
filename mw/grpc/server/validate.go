@@ -3,7 +3,7 @@ package server
 import (
 	"context"
 
-	"github.com/openimsdk/tools/checker"
+	"github.com/presidiummessengersdk/presidium-tools/checker"
 	"google.golang.org/grpc"
 )
 

@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/openimsdk/tools/discovery"
+	"github.com/presidiummessengersdk/presidium-tools/discovery"
 )
 
 type memoryKV struct {

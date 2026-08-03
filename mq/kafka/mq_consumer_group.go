@@ -9,9 +9,9 @@ import (
 	"sync"
 
 	"github.com/IBM/sarama"
-	"github.com/openimsdk/tools/log"
-	"github.com/openimsdk/tools/mcontext"
-	"github.com/openimsdk/tools/mq"
+	"github.com/presidiummessengersdk/presidium-tools/log"
+	"github.com/presidiummessengersdk/presidium-tools/mcontext"
+	"github.com/presidiummessengersdk/presidium-tools/mq"
 )
 
 func NewMConsumerGroupV2(ctx context.Context, conf *Config, groupID string, topics []string, autoCommitEnable bool) (mq.Consumer, error) {
